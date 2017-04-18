@@ -5,7 +5,7 @@
 
 Request from the control program:
 ```
-< GSC2 > < length > <scan average number> <point average number> < CRC >
+< GSC2 > < Length > <Scan average number> <Point average number> < CRC >
 ```
 where
 ```
