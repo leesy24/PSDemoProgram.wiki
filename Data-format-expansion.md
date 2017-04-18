@@ -1,6 +1,7 @@
 ## 1. GSC2 - Getting 2D Scans with average for scans and points of data
  - This is expansion version of GSCN data format of sensor.
- - This support only on RELAY mode.
+ - This func code support only on RELAY mode.
+ - Added average number for averaging scan data.
  - Added average number for averaging point data.
 
 Request from the control program:
