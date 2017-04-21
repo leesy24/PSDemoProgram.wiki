@@ -15,10 +15,13 @@ Follow below steps.
 ~$ connmanctl services
 *AO Wired                ethernet_6ceceb5cc3e2_cable
 ```
-* if you can't see "ethernet_xxx", please check step 1.
+* if you can't see "ethernet_xxx_cable", please check step 1.
 
 3. Set static IP through ConnMan
-* sudo connmanctl config <service> --ipv4 manual <ip_addr> <netmask> <gateway> --nameservers <dns_server>
+* usage:
+```
+sudo connmanctl config <service> --ipv4 manual <ip_addr> <netmask> <gateway> --nameservers <dns_server>
+```
 ```
 ~$ sudo connmanctl config ethernet_6ceceb5cc3e2_cable --ipv4 manual 10.0.10.0 255.255.0.0
 ```
