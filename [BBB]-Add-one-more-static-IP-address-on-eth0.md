@@ -1,23 +1,26 @@
 1. Add eth0 alias interface at the end of interfaces file
-
-`~$ sudo vi /etc/network/interfaces`
-`auto eth0:1`
-`iface eth0:1 inet static`
-`    address 10.0.10.0`
-`    netmask 255.255.0.0`
-
+``` 
+~$ sudo vi /etc/network/interfaces
+auto eth0:1
+iface eth0:1 inet static
+    address 10.0.10.0
+    netmask 255.255.0.0
+```
 
 2. Add eth0 alias interface to NetworkInterfaceBlacklist of connman config file
-
-`~$ sudo vi /etc/connman/main.conf
+```
+~$ sudo vi /etc/connman/main.conf
 NetworkInterfaceBlacklist=SoftAp0,usb0,usb1,eth0:1
-`
+```
 
 3. reboot
+```
+~$ sudo reboot
+```
 
 4. Check eth0 alias interface added
-
-`~$ ifconfig eth0:1
+```
+~$ ifconfig eth0:1
 eth0:1    Link encap:Ethernet  HWaddr 6c:ec:eb:5c:c3:e2  
           inet addr:10.0.10.0  Bcast:10.0.255.255  Mask:255.255.0.0
           UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
@@ -37,4 +40,4 @@ Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
 default         192.168.10.1    0.0.0.0         UG    0      0        0 eth0
 10.0.0.0        *               255.255.0.0     U     0      0        0 eth0
 ...
-`
+```
