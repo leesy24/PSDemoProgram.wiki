@@ -1,4 +1,5 @@
 1. Add eth0 alias interface at the end of interfaces file
+
 `~$ sudo vi /etc/network/interfaces
 auto eth0:1
 iface eth0:1 inet static
@@ -7,6 +8,7 @@ iface eth0:1 inet static
 `
 
 2. Add eth0 alias interface to NetworkInterfaceBlacklist of connman config file
+
 `~$ sudo vi /etc/connman/main.conf
 NetworkInterfaceBlacklist=SoftAp0,usb0,usb1,eth0:1
 `
@@ -14,6 +16,7 @@ NetworkInterfaceBlacklist=SoftAp0,usb0,usb1,eth0:1
 3. reboot
 
 4. Check eth0 alias interface added
+
 `~$ ifconfig eth0:1
 eth0:1    Link encap:Ethernet  HWaddr 6c:ec:eb:5c:c3:e2  
           inet addr:10.0.10.0  Bcast:10.0.255.255  Mask:255.255.0.0
