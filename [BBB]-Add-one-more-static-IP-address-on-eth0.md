@@ -1,11 +1,11 @@
 1. Add eth0 alias interface at the end of interfaces file
 
-`~$ sudo vi /etc/network/interfaces
-auto eth0:1
-iface eth0:1 inet static
-    address 10.0.10.0
-    netmask 255.255.0.0
-`
+`~$ sudo vi /etc/network/interfaces`
+`auto eth0:1`
+`iface eth0:1 inet static`
+`    address 10.0.10.0`
+`    netmask 255.255.0.0`
+
 
 2. Add eth0 alias interface to NetworkInterfaceBlacklist of connman config file
 
