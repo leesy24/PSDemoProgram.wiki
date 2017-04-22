@@ -17,9 +17,19 @@ gcc-linaro-4.9.4-2017.01-i686-mingw32_arm-linux-gnueabihf.tar -> gcc-linaro-4.9.
 c:\Linaro-gcc
 ###   4) 아래 link에서 Cygwin install 파일을 다운로드 받아 실행한다.
 * Cygwin for 64-bit versions of Windows: <https://cygwin.com/setup-x86_64.exe>
-* Cygwin for 32-bit versions of Windows: <https://cygwin.com/setup-x86.exe>
 ###   5) 아래의 화면의 파랑색 테두리로 되어 있는 버튼을 눌러 설치를 진행한다.
-[Install] -> [Continue] -> 
+![](https://github.com/leesy24/Cygwin_setup-x86_64_images/blob/master/Cygwin_setup_1.png)
+![](https://github.com/leesy24/Cygwin_setup-x86_64_images/blob/master/Cygwin_setup_2.png)
+![](https://github.com/leesy24/Cygwin_setup-x86_64_images/blob/master/Cygwin_setup_3.png)
+![](https://github.com/leesy24/Cygwin_setup-x86_64_images/blob/master/Cygwin_setup_4.png)
+![](https://github.com/leesy24/Cygwin_setup-x86_64_images/blob/master/Cygwin_setup_5.png)
+![](https://github.com/leesy24/Cygwin_setup-x86_64_images/blob/master/Cygwin_setup_6.png)
+![](https://github.com/leesy24/Cygwin_setup-x86_64_images/blob/master/Cygwin_setup_6-1.png)
+![](https://github.com/leesy24/Cygwin_setup-x86_64_images/blob/master/Cygwin_setup_7.png)
+![](https://github.com/leesy24/Cygwin_setup-x86_64_images/blob/master/Cygwin_setup_7-1.png)
+![](https://github.com/leesy24/Cygwin_setup-x86_64_images/blob/master/Cygwin_setup_8.png)
+![](https://github.com/leesy24/Cygwin_setup-x86_64_images/blob/master/Cygwin_setup_8-2.png)
+![](https://github.com/leesy24/Cygwin_setup-x86_64_images/blob/master/Cygwin_setup_9.png)
 
 # 2. 프로그램 컴파일
 ## 2.1 소스코드 받기
