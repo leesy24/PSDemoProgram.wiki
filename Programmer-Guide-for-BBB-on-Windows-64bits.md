@@ -1,7 +1,7 @@
 # 1. 개발환경 구축
 
 ## 1.1. 개발 환경
-   Windows 호스트 시스템을 이용한다.
+   Windows 64bits 호스트 시스템을 이용한다.
    * Windows 8.1 - 64bits
    * Windows 10 - 64bits
 
