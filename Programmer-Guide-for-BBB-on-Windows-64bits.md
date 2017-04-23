@@ -29,7 +29,7 @@ ___
 
    Windows 호스트에서 BBB용 프로그램 만들기 위해서는 BBB용 Cross compiler가 필요하며 Linaro(https://www.linaro.org/ )의 ARM 컴파일러를 이용한다. 또한, Makefile을 이용하기 위해서는 make 유틸리티가 필요하며 Windows에서 BBB로 프로그램을 복사하기 위해 scp 유틸리티가 필요하며 Cygwin(https://www.cygwin.com/ )의 make 및 scp 유틸리티를 이용한다.
 
-###   1) 아래 link에서 Linaro ARM cross compiler 파일을 다운로드 받아 저장한다.
+###   1) 아래 링크에서 Linaro ARM cross compiler 파일을 다운로드 받아 저장한다.
 
 * <https://releases.linaro.org/components/toolchain/binaries/4.9-2017.01/arm-linux-gnueabihf/gcc-linaro-4.9.4-2017.01-i686-mingw32_arm-linux-gnueabihf.tar.xz>
 
@@ -47,11 +47,11 @@ ___
 
 * c:\gcc-linaro-4.9.4-2017.01-i686-mingw32_arm-linux-gnueabihf 를 c:\Linaro-gcc 로 변경한다.
 
-###   4) 아래 link에서 Cygwin 설치파일을 다운로드 받아 실행한다.
+###   4) 아래 link에서 Cygwin 설치파일을 다운로드 받아 저장하고 실행한다.
 
 * Cygwin for 64-bit versions of Windows: <https://cygwin.com/setup-x86_64.exe>
 
-###   5) 아래의 화면의 파랑색 테두리로 되어 있는 내용 입력 및 버튼을 눌러 설치를 진행한다.
+###   5) 아래의 내용을 따라 설치를 진행한다.
 
 * Cygwin setup 파일을 실행하고 "다음(N) >" 버튼을 선택한다.
 
