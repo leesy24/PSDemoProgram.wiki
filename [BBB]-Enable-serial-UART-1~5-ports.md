@@ -5,7 +5,7 @@
 
 # 1. 서문
 
-BBB에는 여섯개의 on-board serial port들이 있다. 이중 /dev/ttyO0(UART0) 만이 기본적으로 enable되어 있고 linux serial console로 연결되어 있다.
+BBB에는 여섯개의 on-board serial UART port들이 있다. 이중 /dev/ttyO0(UART0) 만이 기본적으로 enable되어 있고 linux serial console로 연결되어 있다.
 
 ![](https://github.com/leesy24/BBB_images/blob/master/BBB_serial_UARTs.png)
 
@@ -39,7 +39,7 @@ UART들에 대한 pin들과 device들 연계는 다음과 같다.
 
 ![](https://github.com/leesy24/BBB_images/blob/master/BBB_enable_UART_2.png)
  
-## 3) "bone_capemgr.enable_partno=" key를 추가하고 enable하려는 port들을 ","로 분리하여 추가한다. (예: BB-UART1, BB-UART2. BB-UART4, BB-UART5)
+## 3) "bone_capemgr.enable_partno=" key를 추가하고 enable하려는 port들을 ","로 분리하여 추가한다. (예: BB-UART1, BB-UART2, BB-UART3, BB-UART4, BB-UART5)
 
 ![](https://github.com/leesy24/BBB_images/blob/master/BBB_enable_UART_3.png)
  
