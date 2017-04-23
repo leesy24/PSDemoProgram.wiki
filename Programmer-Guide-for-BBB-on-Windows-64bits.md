@@ -17,8 +17,10 @@ ___
 
 ## 1.1 개발 환경
 
-   Windows 64bits 호스트 시스템을 이용한다.
+   BBB에서 실행할 프로그램의 소스코드를 편집하고 프로그램을 생성하기위해 Windows 64bits 호스트 시스템을 이용한다.
+
    * Windows 8.1 - 64bits
+
    * Windows 10 - 64bits
 
 <a name="1.2"/>
@@ -27,11 +29,11 @@ ___
 
    Windows 호스트에서 BBB용 프로그램 만들기 위해서는 BBB용 Cross compiler가 필요하며 Linaro(https://www.linaro.org/ )의 ARM 컴파일러를 이용한다. 또한, Makefile을 이용하기 위해서는 make 유틸리티가 필요하며 Windows에서 BBB로 프로그램을 복사하기 위해 scp 유틸리티가 필요하며 Cygwin(https://www.cygwin.com/ )의 make 및 scp 유틸리티를 이용한다.
 
-###   1) 아래 link에서 tar.xz 파일을 다운로드 받아 저장한다.
+###   1) 아래 link에서 Linaro ARM cross compiler 파일을 다운로드 받아 저장한다.
 
 * <https://releases.linaro.org/components/toolchain/binaries/4.9-2017.01/arm-linux-gnueabihf/gcc-linaro-4.9.4-2017.01-i686-mingw32_arm-linux-gnueabihf.tar.xz>
 
-###   2) 7zip(http://www.7-zip.org/ )등의 압축해제 프로그램을 이용하여 압축을 해제한다.
+###   2) 7zip(http://www.7-zip.org/ )등의 압축해제 프로그램을 이용하여 다운로드 받은 파일의 압축을 해제한다.
 
 * gcc-linaro-4.9.4-2017.01-i686-mingw32_arm-linux-gnueabihf.tar.xz을 압축해제하면 gcc-linaro-4.9.4-2017.01-i686-mingw32_arm-linux-gnueabihf.tar이 생성되고,
 
@@ -41,9 +43,9 @@ ___
 
  ![](https://github.com/leesy24/Linaro-gcc_setup_images/blob/master/Linaro-gcc_setup_3.png)
 
-###   3) 압축해제된 gcc-linaro-4.9.4-2017.01-i686-mingw32_arm-linux-gnueabihf 디렉토리를 c:\에 이동하고 디렉토리 이름을 "Linaro-gcc"로 변경 한다.
+###   3) 압축해제된 gcc-linaro-4.9.4-2017.01-i686-mingw32_arm-linux-gnueabihf 디렉토리를 c:\에 이동하고 디렉토리 이름을 "Linaro-gcc"로 변경한다.
 
-* c:\Linaro-gcc
+* c:\gcc-linaro-4.9.4-2017.01-i686-mingw32_arm-linux-gnueabihf 를 c:\Linaro-gcc 로 변경한다.
 
 ###   4) 아래 link에서 Cygwin install 파일을 다운로드 받아 실행한다.
 
