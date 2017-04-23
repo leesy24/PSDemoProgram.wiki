@@ -1,10 +1,27 @@
+# Table of Contents  
+### [1. 개발환경 구축](#1)
+#### [1.1 개발 환경](#1.1)
+#### [1.2 컴파일러 설치하기](#1.2)
+### [2. 프로그램 컴파일 및 실행](#2)
+#### [2.1 소스코드 받기](#2.1)
+#### [2.2 컴파일](#2.2)
+#### [2.3 실행하기](#2.3)
+
+___
+
+<a name="1."/>
+
 # 1. 개발환경 구축
 
-## 1.1. 개발 환경
+<a name="1.1"/>
+
+## 1.1 개발 환경
 
    Windows 64bits 호스트 시스템을 이용한다.
    * Windows 8.1 - 64bits
    * Windows 10 - 64bits
+
+<a name="1.2"/>
 
 ## 1.2 컴파일러 설치하기
 
@@ -86,10 +103,14 @@
 
 ![](https://github.com/leesy24/Cygwin_setup-x86_64_images/blob/master/Cygwin_setup_9.png)
 
+<a name="2."/>
+
 # 2. 프로그램 컴파일 및 실행
 
 소스코드가 git으로 관리되고 있으며 이중 마지막 파일들을 다운로드 받고, 이를 위에서 설치한 컴파일러 및 make 유틸리티로 컴파일한다.
 컴파일하여 생성된 실행가능한 파일을 BBB에 복사하고 BBB에서 실행할 수 있다.
+
+<a name="2.1"/>
 
 ## 2.1 소스코드 받기
 
@@ -106,6 +127,8 @@
 ![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_2.png)
 
 ![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_3.png)
+
+<a name="2.2"/>
 
 ## 2.2 컴파일
 
@@ -124,6 +147,9 @@
 ### 4) make 완료 후 PSDemoProgram이 생성되었는지 확인한다.
 
 ![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_7.png)
+
+
+<a name="2.3"/>
 
 ## 2.3 실행하기
 
