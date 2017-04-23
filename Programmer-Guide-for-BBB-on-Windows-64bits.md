@@ -158,7 +158,7 @@ Windows 호스트에서 BBB용 프로그램 만들기 위해서는 BBB용 Cross 
 
 따라서, BBB에 프로그램을 복사하여야 하며 scp 유틸리티를 이용하며, BBB의 console에 접속하여야 하며 ssh 유틸리티를 이용한다.
 
-아래 설명에서는 BBB의 IP는 192.168.7.2로 가정한다.
+아래 설명에서는 scp 및 ssh로 BBB에 접속할 수 있는 IP를 192.168.7.2로 가정한다.
 
 ### 1) PSDemoProgram을 BBB에 복사한다.
 
