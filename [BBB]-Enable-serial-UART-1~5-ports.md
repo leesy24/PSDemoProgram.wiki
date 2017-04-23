@@ -7,6 +7,12 @@
 
 BBB에는 여섯개의 on-board serial UART port들이 있다. 이중 /dev/ttyO0(UART0) 만이 기본적으로 enable되어 있고 linux serial console로 연결되어 있다.
 
+* Serial UART 0
+
+![](https://github.com/leesy24/BBB_images/blob/master/BBB_serial_UART0.png)
+
+* Serial UART 1~5
+
 ![](https://github.com/leesy24/BBB_images/blob/master/BBB_serial_UARTs.png)
 
 Enable 되어 있지 않은 UART port들을 사용하려면 먼저 enable 해야 한다.
