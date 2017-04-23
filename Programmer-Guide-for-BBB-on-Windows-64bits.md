@@ -62,11 +62,11 @@
 
 ![](https://github.com/leesy24/Cygwin_setup-x86_64_images/blob/master/Cygwin_setup_6-1.png)
 
-* Search 부분에 "make"를 입력하면 표시되는 Devel의 make: 부분의 skip을 선택하여 아래와 같이 표시되도록 한다.
+* make 유틸리티를 설치하기 위해 Search 부분에 "make"를 입력하면 표시되는 Devel의 make: 부분의 skip을 선택하여 아래와 같이 표시되도록 한다.
 
 ![](https://github.com/leesy24/Cygwin_setup-x86_64_images/blob/master/Cygwin_setup_7_make.png)
 
-* Search 부분에 "openssh"를 입력하면 표시되는 Net의 openssh: 부분의 skip을 선택하여 아래와 같이 표시되도록 하고 "다음(N) >" 버튼을 선택한다.
+* scp 유틸리티를 설치하기 위해 Search 부분에 "openssh"를 입력하면 표시되는 Net의 openssh: 부분의 skip을 선택하여 아래와 같이 표시되도록 하고 "다음(N) >" 버튼을 선택한다.
 
 ![](https://github.com/leesy24/Cygwin_setup-x86_64_images/blob/master/Cygwin_setup_7_openssh.png)
 
