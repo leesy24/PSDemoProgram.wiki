@@ -35,7 +35,51 @@ ___
 
 ###   2) 아래의 내용을 따라 설치를 진행한다.
 
-* MinGW 및 MSYS 설치파일
+* MinGW 및 MSYS 설치파일을 실행하고 "Install" 버튼을 선택한다.
+
+![](https://github.com/leesy24/MinGW_MSYS_setup_images/blob/master/MinGW_MSYS_setup_1.png)
+
+* "Continue" 버튼을 선택한다.
+
+![](https://github.com/leesy24/MinGW_MSYS_setup_images/blob/master/MinGW_MSYS_setup_2.png)
+
+* 아래와 같이 진행된다.
+
+![](https://github.com/leesy24/MinGW_MSYS_setup_images/blob/master/MinGW_MSYS_setup_3.png)
+
+* "Continue" 버튼을 선택한다.
+
+![](https://github.com/leesy24/MinGW_MSYS_setup_images/blob/master/MinGW_MSYS_setup_4.png)
+
+* Package들이 표시되고 "mingw-developer-toolkit", "mingw32-base", "mingw32-gcc-g++" 및 "msys-base" package들에 대하여 "Mark for Installation"을 선택한다.
+
+![](https://github.com/leesy24/MinGW_MSYS_setup_images/blob/master/MinGW_MSYS_setup_5.png)
+![](https://github.com/leesy24/MinGW_MSYS_setup_images/blob/master/MinGW_MSYS_setup_5-1.png)
+![](https://github.com/leesy24/MinGW_MSYS_setup_images/blob/master/MinGW_MSYS_setup_5-2.png)
+![](https://github.com/leesy24/MinGW_MSYS_setup_images/blob/master/MinGW_MSYS_setup_5-3.png)
+![](https://github.com/leesy24/MinGW_MSYS_setup_images/blob/master/MinGW_MSYS_setup_5-4.png)
+
+* "Installation" 메뉴의 "Apply Changes" 메뉴를 선택한다.
+
+![](https://github.com/leesy24/MinGW_MSYS_setup_images/blob/master/MinGW_MSYS_setup_6.png)
+
+* "Apply" 버튼을 선택한다.
+
+![](https://github.com/leesy24/MinGW_MSYS_setup_images/blob/master/MinGW_MSYS_setup_7.png)
+
+* 아래와 같이 진행된다.
+
+![](https://github.com/leesy24/MinGW_MSYS_setup_images/blob/master/MinGW_MSYS_setup_8.png)
+![](https://github.com/leesy24/MinGW_MSYS_setup_images/blob/master/MinGW_MSYS_setup_9.png)
+
+* "Close" 버튼을 선택한다.
+
+![](https://github.com/leesy24/MinGW_MSYS_setup_images/blob/master/MinGW_MSYS_setup_10.png)
+
+* 설치가 완료되면 아래와 같이 표시되고 "닫기"를 선택한다.
+
+![](https://github.com/leesy24/MinGW_MSYS_setup_images/blob/master/MinGW_MSYS_setup_11.png)
+![](https://github.com/leesy24/MinGW_MSYS_setup_images/blob/master/MinGW_MSYS_setup_12.png)
 
 <a name="2."/>
 
