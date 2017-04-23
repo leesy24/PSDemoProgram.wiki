@@ -108,7 +108,7 @@ ___
 
 ## 2.2 컴파일
 
-### 1) cmd.exe를 실행하고 받아놓은 소스코드 위치에 있는 폴더중 Release-windows로 이동한다.
+### 1) Windows의 cmd.exe를 실행하고 받아놓은 소스코드 위치에 있는 폴더중 Release-windows로 이동한다.
 
 ![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_4_win.png)
 
@@ -120,10 +120,16 @@ ___
 
 ![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_6_win.png)
 
-### 4) make 완료 후 PSDemoProgram 프로그램이 생성되었는지 확인한다.
+### 4) make 완료 후 PSDemoProgram.exe 프로그램이 생성되었는지 확인한다.
 
 ![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_7_win.png)
 
 <a name="2.3"/>
 
 ## 2.3 실행하기
+
+### 1) 생성된 PSDemoProgram.exe 프로그램을 Windows의 cmd.exe에서 실행한다.
+
+![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_8_win.png)
+
+## End of document.
