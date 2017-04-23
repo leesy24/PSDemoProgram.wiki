@@ -109,14 +109,13 @@ ___
 
 # 2. 프로그램 컴파일 및 실행
 
-소스코드가 git으로 관리되고 있으며 이중 마지막 파일들을 다운로드 받고, 이를 위에서 설치한 컴파일러 및 make 유틸리티로 컴파일한다.
-컴파일하여 생성된 실행가능한 파일을 BBB에 복사하고 BBB에서 실행할 수 있다.
+소스코드 및 변경사항을 git(https://git-scm.com/ )으로 관리되고 있으며 이중 최종 소스코드 파일들을 다운로드 받고, 이를 위에서 설치한 컴파일러 및 유틸리티로 컴파일하고 프로그램을 생성한다. 컴파일하여 생성된 BBB에서 실행가능한 프로그램 파일을 BBB에 복사하고 BBB에서 실행할 수 있다.
 
 <a name="2.1"/>
 
 ## 2.1 소스코드 받기
 
-### 1) 아래 링크의 홈페이지에 접속한다.
+### 1) 아래 링크의 PSDemoProgram 사이트에 접속한다.
 
 * <https://github.com/leesy24/PSDemoProgram>
 
@@ -127,7 +126,6 @@ ___
 ### 3) 다운로드 받은 zip 파일을 적당한 폴더로 이동하고 압축해제한다.
 
 ![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_2.png)
-
 ![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_3.png)
 
 <a name="2.2"/>
@@ -146,7 +144,7 @@ ___
 
 ![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_6.png)
 
-### 4) make 완료 후 PSDemoProgram이 생성되었는지 확인한다.
+### 4) make 완료 후 PSDemoProgram 프로그램이 생성되었는지 확인한다.
 
 ![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_7.png)
 
