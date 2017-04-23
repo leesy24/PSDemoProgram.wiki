@@ -85,13 +85,44 @@ ___
 
 # 2. 프로그램 컴파일
 
+소스코드 및 변경사항을 git(https://git-scm.com/ )으로 관리되고 있으며 이중 최종 소스코드 파일들을 다운로드 받고, 이를 위에서 설치한 컴파일러 및 유틸리티로 컴파일하고 프로그램을 생성한다. 컴파일하여 생성된 Windows에서 실행가능한 프로그램 파일을 Windows의 cmd.exe에서 실행할 수 있다.
+
 <a name="2.1"/>
 
 ## 2.1 소스코드 받기
 
+### 1) 아래 링크의 PSDemoProgram 사이트에 접속한다.
+
+* <https://github.com/leesy24/PSDemoProgram>
+
+### 2) "Clone or download"의 "Download ZIP"을 선택하여 zip 파일을 다운로드 받는다.
+
+![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_1.png)
+
+### 3) 다운로드 받은 zip 파일을 적당한 폴더로 이동하고 압축해제한다.
+
+![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_2.png)
+![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_3.png)
+
 <a name="2.2"/>
 
 ## 2.2 컴파일
+
+### 1) cmd.exe를 실행하고 받아놓은 소스코드 위치에 있는 폴더중 Release-windows로 이동한다.
+
+![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_4_win.png)
+
+### 2) 커파일러 및 유틸리티를 사용할 수 있도록 설정하는 setenv.bat를 실행한다.
+
+![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_5_win.png)
+
+### 3) 프로그램 생성을 위해 make를 실행한다.
+
+![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_6_win.png)
+
+### 4) make 완료 후 PSDemoProgram 프로그램이 생성되었는지 확인한다.
+
+![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_7_win.png)
 
 <a name="2.3"/>
 
