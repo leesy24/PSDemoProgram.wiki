@@ -134,19 +134,19 @@ ___
 
 ### 1) cmd.exe를 실행하고 받아놓은 소스코드 위치에 있는 폴더중 Release-bbb로 이동한다.
 
-![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_4.png)
+![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_4_bbb.png)
 
 ### 2) 커파일러 및 유틸리티를 사용할 수 있도록 설정하는 setenv.bat를 실행한다.
 
-![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_5.png)
+![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_5_bbb.png)
 
 ### 3) 프로그램 생성을 위해 make를 실행한다.
 
-![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_6.png)
+![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_6_bbb.png)
 
 ### 4) make 완료 후 PSDemoProgram 프로그램이 생성되었는지 확인한다.
 
-![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_7.png)
+![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_7_bbb.png)
 
 
 <a name="2.3"/>
