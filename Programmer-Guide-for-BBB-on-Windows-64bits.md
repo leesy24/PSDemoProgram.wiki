@@ -47,7 +47,7 @@ ___
 
 * c:\gcc-linaro-4.9.4-2017.01-i686-mingw32_arm-linux-gnueabihf 를 c:\Linaro-gcc 로 변경한다.
 
-###   4) 아래 link에서 Cygwin install 파일을 다운로드 받아 실행한다.
+###   4) 아래 link에서 Cygwin 설치파일을 다운로드 받아 실행한다.
 
 * Cygwin for 64-bit versions of Windows: <https://cygwin.com/setup-x86_64.exe>
 
