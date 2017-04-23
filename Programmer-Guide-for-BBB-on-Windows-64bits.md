@@ -132,7 +132,7 @@ ___
 
 ## 2.2 컴파일
 
-### 1) cmd.exe를 실행하고 받아놓은 소스코드 위치에 있는 폴더중 Release-bbb로 이동한다.
+### 1) Windows의 cmd.exe를 실행하고 받아놓은 소스코드 위치에 있는 폴더중 Release-bbb로 이동한다.
 
 ![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_4_bbb.png)
 
