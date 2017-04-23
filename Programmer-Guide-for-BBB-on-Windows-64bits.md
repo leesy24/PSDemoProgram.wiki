@@ -27,7 +27,9 @@ ___
 
 ## 1.2 컴파일러 및 유틸리티 설치하기
 
-   Windows 호스트에서 BBB용 프로그램 만들기 위해서는 BBB용 Cross compiler가 필요하며 Linaro(https://www.linaro.org/ )의 ARM 컴파일러를 이용한다. 또한, Makefile을 이용하기 위해서는 make 유틸리티가 필요하며 Windows에서 BBB로 프로그램을 복사하기 위해 scp 유틸리티가 필요하며 Cygwin(https://www.cygwin.com/ )의 make 및 scp 유틸리티를 이용한다.
+Windows 호스트에서 BBB용 프로그램 만들기 위해서는 BBB용 Cross compiler가 필요하며 Linaro(https://www.linaro.org/ )의 ARM 컴파일러를 이용한다.
+
+또한, Makefile을 이용하기 위해서는 make 유틸리티가 필요하며, Windows에서 BBB로 프로그램을 복사하기 위해 scp 유틸리티가 필요하며, 복사한 프로그램을 BBB에서 실행하기 위해서는 BBB의 terminal에 접속하여야 하며 이를 위해 ssh 유틸리티가 필요하며 Cygwin(https://www.cygwin.com/ )의 make, scp 및 ssh 유틸리티를 이용한다.
 
 ###   1) 아래 링크에서 Linaro ARM cross compiler 파일을 다운로드 받아 저장한다.
 
@@ -148,9 +150,18 @@ ___
 
 ![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_7_bbb.png)
 
-
 <a name="2.3"/>
 
 ## 2.3 실행하기
 
-### 1) 생성된 PSDemoProgram을 BBB에 
+위에서 생성된 프로그램은 Windows에서는 실행할 수 없고 BBB에서 실행할 수 있다.
+
+따라서, BBB에 프로그램을 복사하여야 하며 scp 유틸리티를 이용한다. 또한, BBB의 terminal에 접속하여야 하며 ssh 유틸리티를 이용한다.
+
+아래 설명에서는 BBB의 IP는 192.168.7.2로 가정한다.
+
+### 1) 생성된 PSDemoProgram을 BBB에 복사한다.
+
+### 2) BBB의 terminal에 접속하여 PSDemoProgram을 실행한다.
+
+## End of document.
