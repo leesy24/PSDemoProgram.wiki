@@ -8,6 +8,8 @@
 
    * Install Etcher that image writer. (https://www.etcher.io/)
 
+   * Install BBB drivers. (Refer step2 of https://beagleboard.org/getting-started )
+
 # 1. Download BBB latest image
 
    * Visit <http://beagleboard.org/latest-images>.
@@ -45,19 +47,21 @@
 
    * Power on by connecting USB cable with USB host port of PC or NoteBook and USB client port of BBB.
 
-      -> After boot BBB, You can see COM port for BBB on PC or NoteBook.
-
-   * Open COMx port for BBB on Windows of PC or NoteBook.
+      -> After boot BBB, You can see COM port for BBB on PC or NoteBook as below "Gadget Serial(COM1)".
 
 ![](https://github.com/leesy24/BBB_images/blob/master/BBB_update_image_12.png)
 
-   * Login with ID = debian and Password = temppwd.
+   * Open COMx port for BBB on Windows of PC or NoteBook.
 
 ![](https://github.com/leesy24/BBB_images/blob/master/BBB_update_image_13.png)
 
-   * Run "sudo vi /boot/uEnv.txt".
+   * Login with ID = debian and Password = temppwd.
 
 ![](https://github.com/leesy24/BBB_images/blob/master/BBB_update_image_14.png)
+
+   * Run "sudo vi /boot/uEnv.txt".
+
+![](https://github.com/leesy24/BBB_images/blob/master/BBB_update_image_15.png)
 
    * Edit in /boot/uEnv.txt and Save&exit with ":wq".
 
