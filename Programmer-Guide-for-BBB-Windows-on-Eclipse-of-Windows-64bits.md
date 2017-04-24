@@ -7,8 +7,14 @@
 ### [2. 프로그램 컴파일 및 실행](#2.)
 #### [2.1 소스코드 받기](#2.1)
 #### [2.2 Eclipse에서 소스코드 및 프로젝트 가져오기](#2.2)
-#### [2.3 컴파일](#2.3)
-#### [2.3 실행하기](#2.3)
+#### [2.3 BBB용 컴파일](#2.3)
+##### [2.3.1 Debug version](#2.3.1)
+##### [2.3.2 Release version](#2.3.2)
+#### [2.4 Windows용 컴파일](#2.4)
+##### [2.4.1 Debug version](#2.4.1)
+##### [2.4.2 Release version](#2.4.2)
+#### [2.5 BBB용 실행하기](#2.5)
+#### [2.6 Windows용 실행하기](#2.6)
 
 ___
 
@@ -255,48 +261,144 @@ Eclipse 에서 BBB용 프로그램 만들기 위해서는 BBB용 Cross compiler�
 
 <a name="2.3"/>
 
-## 2.3 컴파일
+## 2.3 BBB용 컴파일
 
-### 1) Windows의 cmd.exe를 실행하고 받아놓은 소스코드 위치에 있는 폴더중 Release-bbb로 이동한다.
+<a name="2.3.1"/>
 
-![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_4_bbb.png)
+### 2.3.1 Debug version
 
-### 2) 커파일러 및 유틸리티를 사용할 수 있도록 PATH 환경변수를 설정하는 setenv.bat를 실행한다.
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_30.png)
 
-![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_5_bbb.png)
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_31.png)
 
-### 3) 프로그램 생성을 위해 make를 실행한다.
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_32.png)
 
-![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_6_bbb.png)
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_33.png)
 
-### 4) make 완료 후 PSDemoProgram 프로그램이 생성되었는지 확인한다.
+<a name="2.3.2"/>
 
-![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_7_bbb.png)
+### 2.3.2 Release version
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_40.png)
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_41.png)
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_42.png)
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_43.png)
 
 <a name="2.4"/>
 
-## 2.4 실행하기
+## 2.4 Windows용 컴파일
+
+<a name="2.4.1"/>
+
+### 2.4.1 Debug version
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_50.png)
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_51.png)
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_52.png)
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_53.png)
+
+<a name="2.4.2"/>
+
+### 2.4.2 Release version
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_60.png)
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_61.png)
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_62.png)
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_63.png)
+
+<a name="2.5"/>
+
+## 2.5 BBB용 실행하기
 
 위에서 생성된 프로그램은 Windows에서는 실행할 수 없고 BBB에서 실행할 수 있다.
 
-따라서, BBB에 프로그램을 복사하여야 하며 scp 유틸리티를 이용하며, BBB의 console에 접속하여 실행하여야 하며 ssh 유틸리티를 이용한다.
+따라서, BBB에 프로그램을 복사하여야 하며 BBB의 console에 접속하여 실행하여야 한다. 이를 위해 Eclipse의 Remote System을 이용한다.
 
-아래 설명에서는 scp 및 ssh로 BBB에 접속할 수 있는 IP를 192.168.7.2로 가정하고, Login ID/Password는 debian/temppwd이다.
+아래 설명에서는 Eclipse의 Remote System으로 BBB에 접속할 수 있는 IP를 192.168.7.2로 가정하고, Login ID/Password는 debian/temppwd이다.
 
-### 1) PSDemoProgram을 BBB에 복사한다.
+* Search and click "Remote Systems" on Show View menu of Window menu.
 
-   -> "scp PSDemoProgram debian@192.168.7.2:/home/debian/" 입력
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_70.png)
 
-![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_8_bbb.png)
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_71.png)
 
-### 2) BBB의 console에 접속한다.
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_72.png)
 
-   -> "ssh debian@192.168.7.2" 입력
+* Define connection to BBB though SSH.
 
-![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_9_bbb.png)
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_73.png)
 
-### 3) PSDemoProgram을 실행한다.
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_74.png)
 
-![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_10_bbb.png)
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_75.png)
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_76.png)
+
+* Connect to "My Home" of BBB through SSH with User ID = debian and Password = temppwd.
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_77.png)
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_78.png)
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_79.png)
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_80.png)
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_81.png)
+
+* Copy built executable file PSDemoProgram on "Drives" on Local to "My Home" on BBB.
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_82.png)
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_83.png)
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_84.png)
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_85.png)
+
+* Set PSDemoProgram permissions to executable.
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_86.png)
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_87.png)
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_88.png)
+
+* Execute PSDemoProgram on BBB through SSH shell.
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_89.png)
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_90.png)
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_91.png)
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_92.png)
+
+<a name="2.6"/>
+
+## 2.6 Windows용 실행하기
+
+<a name="2.6.1"/>
+
+### 2.6.1 Eclipse에서 실행하기
+
+<a name="2.6.2"/>
+
+### 2.6.2 Windows cmd.exe에서 실행하기
+
+* Open cmd.exe of Windows
+
+* Change directory to "C:\PSDemoProgram-master\Release-windows".
+
+* Execute "PSDemoProgram.exe".
 
 ## End of document.
