@@ -20,7 +20,7 @@
 
    * Insert MicroSD card to slot at PC or NoteBook.
 
-   * Run Ether and write BBB latest image.
+   * Run Ether and write BBB latest image with followings.
 
 ![](https://github.com/leesy24/BBB_images/blob/master/BBB_update_image_1.png)
 ![](https://github.com/leesy24/BBB_images/blob/master/BBB_update_image_2.png)
