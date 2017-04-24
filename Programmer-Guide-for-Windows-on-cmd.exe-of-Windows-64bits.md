@@ -29,7 +29,7 @@ ___
 
 ## 1.2 컴파일러 및 유틸리티 설치하기
 
-   Windows 호스트에서 Windows용 프로그램 만들기 위해서는 Windows용 compiler가 필요하며 MinGW(http://www.mingw.org/ )의 ARM 컴파일러를 이용한다. 또한, Makefile을 이용하기 위해서는 make 유틸리티가 필요하며 MinGW중 MSYS(http://www.mingw.org/wiki/MSYS )의 make 프로그램을 이용한다.
+   Windows 호스트에서 Windows용 프로그램 만들기 위해서는 Windows용 compiler가 필요하며 MinGW(http://www.mingw.org/ )의 Windows 컴파일러를 이용한다. 또한, Makefile을 이용하기 위해서는 make 유틸리티가 필요하며 MinGW중 MSYS(http://www.mingw.org/wiki/MSYS )의 make 프로그램을 이용한다.
 
 ###   1) 아래 링크에서 MinGW 및 MSYS 설치파일을 다운로드 받아 저장하고 실행한다. 
 
