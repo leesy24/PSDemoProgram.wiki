@@ -321,9 +321,9 @@ Eclipse 에서 BBB용 프로그램 만들기 위해서는 BBB용 Cross compiler�
 
 ## 2.5 BBB용 실행하기
 
-위에서 생성된 프로그램은 Windows에서는 실행할 수 없고 BBB에서 실행할 수 있다.
+위 "BBB용 컴파일"에서 생성된 프로그램은 Windows에서는 실행할 수 없고 BBB에서 실행할 수 있다.
 
-따라서, BBB에 프로그램을 복사하여야 하며 BBB의 console에 접속하여 실행하여야 한다. 이를 위해 Eclipse의 Remote System을 이용한다.
+따라서, 프로그램을 BBB에 복사하여야 하며 BBB의 console에 접속하여 실행하여야 한다. 이를 위해 Eclipse의 Remote System을 이용한다.
 
 아래 설명에서는 Eclipse의 Remote System으로 BBB에 접속할 수 있는 IP를 192.168.7.2로 가정하고, Login ID/Password는 debian/temppwd이다.
 
