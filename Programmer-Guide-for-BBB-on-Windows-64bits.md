@@ -156,7 +156,7 @@ Windows 호스트에서 BBB용 프로그램 만들기 위해서는 BBB용 Cross 
 
 위에서 생성된 프로그램은 Windows에서는 실행할 수 없고 BBB에서 실행할 수 있다.
 
-따라서, BBB에 프로그램을 복사하여야 하며 scp 유틸리티를 이용하며, BBB의 console에 접속하여야 하며 ssh 유틸리티를 이용한다.
+따라서, BBB에 프로그램을 복사하여야 하며 scp 유틸리티를 이용하며, BBB의 console에 접속하여 실행하여야 하며 ssh 유틸리티를 이용한다.
 
 아래 설명에서는 scp 및 ssh로 BBB에 접속할 수 있는 IP를 192.168.7.2로 가정하고, Login ID/Password는 debian/temppwd이다.
 
