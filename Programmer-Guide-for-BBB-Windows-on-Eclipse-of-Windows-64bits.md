@@ -6,7 +6,8 @@
 #### [1.4 Windows용 컴파일러 및 유틸리티 설치하기](#1.4)
 ### [2. 프로그램 컴파일 및 실행](#2.)
 #### [2.1 소스코드 받기](#2.1)
-#### [2.2 컴파일](#2.2)
+#### [2.2 Eclipse에서 소스코드 및 프로젝트 가져오기](#2.2)
+#### [2.3 컴파일](#2.3)
 #### [2.3 실행하기](#2.3)
 
 ___
@@ -38,13 +39,21 @@ Eclipse는 IDE(통합 개발 환경)으로 debugging, multi platform build, 등�
 * Click "DOWNLOAD 64 BIT" button on <https://eclipse.org/downloads/>
 
 ![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_1.png)
+
 ![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_2.png)
+
 ![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_3.png)
+
 ![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_4.png)
+
 ![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_5.png)
+
 ![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_6.png)
+
 ![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_7.png)
+
 ![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_8.png)
+
 ![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_9.png)
 
 <a name="1.3"/>
@@ -158,9 +167,13 @@ Eclipse 에서 BBB용 프로그램 만들기 위해서는 BBB용 Cross compiler�
 * Package들이 표시되고 "mingw-developer-toolkit", "mingw32-base", "mingw32-gcc-g++" 및 "msys-base" package들에 대하여 "Mark for Installation"을 선택한다.
 
 ![](https://github.com/leesy24/MinGW_MSYS_setup_images/blob/master/MinGW_MSYS_setup_5.png)
+
 ![](https://github.com/leesy24/MinGW_MSYS_setup_images/blob/master/MinGW_MSYS_setup_5-1.png)
+
 ![](https://github.com/leesy24/MinGW_MSYS_setup_images/blob/master/MinGW_MSYS_setup_5-2.png)
+
 ![](https://github.com/leesy24/MinGW_MSYS_setup_images/blob/master/MinGW_MSYS_setup_5-3.png)
+
 ![](https://github.com/leesy24/MinGW_MSYS_setup_images/blob/master/MinGW_MSYS_setup_5-4.png)
 
 * "Installation" 메뉴의 "Apply Changes" 메뉴를 선택한다.
@@ -174,6 +187,7 @@ Eclipse 에서 BBB용 프로그램 만들기 위해서는 BBB용 Cross compiler�
 * 아래와 같이 진행된다.
 
 ![](https://github.com/leesy24/MinGW_MSYS_setup_images/blob/master/MinGW_MSYS_setup_8.png)
+
 ![](https://github.com/leesy24/MinGW_MSYS_setup_images/blob/master/MinGW_MSYS_setup_9.png)
 
 * "Close" 버튼을 선택한다.
@@ -183,6 +197,7 @@ Eclipse 에서 BBB용 프로그램 만들기 위해서는 BBB용 Cross compiler�
 * 설치가 완료되면 아래와 같이 표시되고 "닫기"를 선택한다.
 
 ![](https://github.com/leesy24/MinGW_MSYS_setup_images/blob/master/MinGW_MSYS_setup_11.png)
+
 ![](https://github.com/leesy24/MinGW_MSYS_setup_images/blob/master/MinGW_MSYS_setup_12.png)
 
 <a name="2."/>
@@ -205,12 +220,42 @@ Eclipse 에서 BBB용 프로그램 만들기 위해서는 BBB용 Cross compiler�
 
 ### 3) 다운로드 받은 zip 파일을 적당한 폴더로 이동하고 압축해제한다.
 
+   -> 아래와는 달리 본 설명에서는 "C:\"에 압축을 해제하여 "C:\PSDemoProgram-master"를 만드는것으로 한다.
+
 ![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_2.png)
 ![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_3.png)
 
 <a name="2.2"/>
 
-## 2.2 컴파일
+## 2.2 Eclipse에서 소스코드 및 프로젝트 가져오기
+
+* Open Eclipse and Click mouse right button on Project Explorer window.
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_20.png)
+
+* Click on "Projects from Folder or Archive".
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_21.png)
+
+* Click "Directory" button.
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_22.png)
+
+* Move to "C:\PSDemoProgram-mastrer" and click "OK"("확인") button.
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_23.png)
+
+* Click "Finish" button.
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_24.png)
+
+* Check "PSDemoProgram" item on Project Explorer window.
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_25.png)
+
+<a name="2.3"/>
+
+## 2.3 컴파일
 
 ### 1) Windows의 cmd.exe를 실행하고 받아놓은 소스코드 위치에 있는 폴더중 Release-bbb로 이동한다.
 
@@ -228,9 +273,9 @@ Eclipse 에서 BBB용 프로그램 만들기 위해서는 BBB용 Cross compiler�
 
 ![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_7_bbb.png)
 
-<a name="2.3"/>
+<a name="2.4"/>
 
-## 2.3 실행하기
+## 2.4 실행하기
 
 위에서 생성된 프로그램은 Windows에서는 실행할 수 없고 BBB에서 실행할 수 있다.
 
