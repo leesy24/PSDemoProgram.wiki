@@ -15,6 +15,8 @@
 ##### [2.4.2 Release version](#2.4.2)
 #### [2.5 BBB용 실행하기](#2.5)
 #### [2.6 Windows용 실행하기](#2.6)
+##### [2.6.1 Eclipse에서 실행하기](#2.6.1)
+##### [2.6.2 cmd.exe에서 실행하기](#2.6.2)
 
 ___
 
@@ -391,14 +393,28 @@ Eclipse 에서 BBB용 프로그램 만들기 위해서는 BBB용 Cross compiler�
 
 ### 2.6.1 Eclipse에서 실행하기
 
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_100.png)
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_101.png)
+
 <a name="2.6.2"/>
 
 ### 2.6.2 Windows cmd.exe에서 실행하기
 
 * Open cmd.exe of Windows
 
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_102.png)
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_103.png)
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_104.png)
+
 * Change directory to "C:\PSDemoProgram-master\Release-windows".
 
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_105.png)
+
 * Execute "PSDemoProgram.exe".
+
+![](https://github.com/leesy24/PSDemoProgram_build_Eclipse_images/blob/master/PSDemoProgram_build_106.png)
 
 ## End of document.
