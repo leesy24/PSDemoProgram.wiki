@@ -138,7 +138,7 @@ Windows 호스트에서 BBB용 프로그램 만들기 위해서는 BBB용 Cross 
 
 ![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_4_bbb.png)
 
-### 2) 커파일러 및 유틸리티를 사용할 수 있도록 설정하는 setenv.bat를 실행한다.
+### 2) 커파일러 및 유틸리티를 사용할 수 있도록 PATH 환경변수를 설정하는 setenv.bat를 실행한다.
 
 ![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_5_bbb.png)
 
