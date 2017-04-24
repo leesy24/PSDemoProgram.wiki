@@ -162,9 +162,13 @@ Windows 호스트에서 BBB용 프로그램 만들기 위해서는 BBB용 Cross 
 
 ### 1) PSDemoProgram을 BBB에 복사한다.
 
+   -> "scp PSDemoProgram debian@192.168.7.2:/home/debian/" 입력
+
 ![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_8_bbb.png)
 
 ### 2) BBB의 console에 접속한다.
+
+   -> "ssh debian@192.168.7.2" 입력
 
 ![](https://github.com/leesy24/PSDemoProgram_build_Windows_images/blob/master/PSDemoProgram_build_9_bbb.png)
 
