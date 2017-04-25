@@ -1,7 +1,12 @@
 linux default serial console이 ttyO0(UART0)로 되어 있다. 이를 다른 UART로 변경하는 방법을 설명합니다.
 이 설명에서는 ttyO1(UART1)으로 변경한다.
 
-### 0. U-boot의 command mode로 진입한다.
+### 0. uEnv.txt의 UART1을 enable한다.
+
+```
+```
+
+### 1. U-boot의 command mode로 진입한다.
 
 ```
 U-Boot SPL 2017.03-00002-gd12b1519b4 (Mar 14 2017 - 10:28:26)
@@ -10,7 +15,7 @@ Press SPACE to abort autoboot in 2 seconds
 => 
 ```
 
-### 1. U-boot의 environment variable 중 init_console의 값을 아래와 같이 변경한다.
+### 2. U-boot의 environment variable 중 init_console의 값을 아래와 같이 변경한다.
 
 ```
 => printenv init_console
@@ -20,7 +25,7 @@ init_console=if test $board_name = A335_ICE; then setenv console ttyO3,115200n8;
 init_console=if test $board_name = A335_ICE; then setenv console ttyO3,115200n8;else setenv console ttyO1,115200n8;fi;
 ```
 
-### 2. bootcmd를 실행한다.
+### 3. bootcmd를 실행한다.
 
 ```
 => run bootcmd
