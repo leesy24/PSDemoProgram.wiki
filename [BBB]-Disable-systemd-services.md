@@ -11,7 +11,7 @@ sudo systemctl disable node-red.socket
 sudo systemctl disable bonescript-autorun.service
 sudo systemctl disable systemd-timesyncd.service
 sudo systemctl disable haveged.service
-sudo systemctl disable alsa-utils.service
+sudo systemctl mask alsa-restore.service
 ```
 
 
@@ -21,3 +21,4 @@ sudo systemctl disable graphical.target
 sudo systemctl disable systemd-random-seed.service
 sudo systemctl disable sound.target
 sudo systemctl disable alsa-restore.service
+sudo systemctl disable alsa-utils.service
