@@ -4,4 +4,5 @@ ref.: https://askubuntu.com/questions/49416/prevent-stop-wpa-supplicant-from-sta
 
 ```
 sudo systemctl disable dbus.service
+sudo systemctl disable dbus.socket
 ```
