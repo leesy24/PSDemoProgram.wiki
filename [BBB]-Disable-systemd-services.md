@@ -12,6 +12,7 @@ sudo systemctl disable bonescript-autorun.service
 sudo systemctl disable systemd-timesyncd.service
 sudo systemctl disable haveged.service
 sudo systemctl mask alsa-restore.service
+sudo systemctl mask wpa_supplicant.service
 ```
 
 
