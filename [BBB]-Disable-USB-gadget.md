@@ -1,4 +1,4 @@
-### 1. Modify /boot/uEnv.txt
+### 1. Modify /opt/scripts/boot/am335x_evm.sh
 
 ```
 unset usb0 usb1
