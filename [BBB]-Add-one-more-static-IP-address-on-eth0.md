@@ -20,8 +20,8 @@ NetworkInterfaceBlacklist=SoftAp0,usb0,usb1,eth0:0
 
 4. Check eth0 alias interface added
 ```
-~$ ifconfig eth0:1
-eth0:1    Link encap:Ethernet  HWaddr 6c:ec:eb:5c:c3:e2  
+~$ ifconfig eth0:0
+eth0:0    Link encap:Ethernet  HWaddr 6c:ec:eb:5c:c3:e2  
           inet addr:10.0.10.0  Bcast:10.0.255.255  Mask:255.255.0.0
           UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
           Interrupt:173 
