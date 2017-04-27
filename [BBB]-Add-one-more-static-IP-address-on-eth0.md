@@ -1,8 +1,8 @@
 1. Add eth0 alias interface at the end of interfaces file
 ``` 
 ~$ sudo vi /etc/network/interfaces
-auto eth0:1
-iface eth0:1 inet static
+auto eth0:0
+iface eth0:0 inet static
     address 10.0.10.0
     netmask 255.255.0.0
 ```
@@ -10,7 +10,7 @@ iface eth0:1 inet static
 2. Add eth0 alias interface to NetworkInterfaceBlacklist of connman config file
 ```
 ~$ sudo vi /etc/connman/main.conf
-NetworkInterfaceBlacklist=SoftAp0,usb0,usb1,eth0:1
+NetworkInterfaceBlacklist=SoftAp0,usb0,usb1,eth0:0
 ```
 
 3. reboot
