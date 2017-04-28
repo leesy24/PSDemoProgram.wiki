@@ -6,33 +6,28 @@ PSDemoProgram의 경우 network setup이 완료되고 나서 실행되어야 하
 ```
 ~$ cd /lib/systemd/system/
 ```
+
 ```
 ~$ sudo vi PSDemoProgram.service
 ```
-> [Unit]
 
-> Description=PSDemoProgram Service
+```
+[Unit]
+Description=PSDemoProgram Service
+After=connman.service
 
-> After=connman.service
+[Service]
+ExecStart=/home/debian/PSDemoProgram RELAY_U /dev/ttyO1 10.0.8.86 1024 1025
 
->  
-
-> [Service]
-
-> ExecStart=/home/debian/PSDemoProgram RELAY_U /dev/ttyO1 10.0.8.86 1024 1025
-
->  
-
-> [Install]
-
-> WantedBy=multi-user.target
-
-> Alias=PSDemoProgram.service
-
+[Install]
+WantedBy=multi-user.target
+Alias=PSDemoProgram.service
+```
 
 ```
 ~$ sudo systemctl enable PSDemoProgram.service
 ```
+
 ```
 ~$ sudo systemctl start PSDemoProgram.service
 ```
