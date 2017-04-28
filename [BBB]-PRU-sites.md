@@ -8,3 +8,4 @@ http://events.linuxfoundation.org/sites/events/files/slides/Enhancing%20RT%20Cap
 
 http://processors.wiki.ti.com/index.php/PRU_Training:_Hands-on_Labs
 
+https://credentiality2.blogspot.kr/2015/09/beaglebone-pru-gpio-example.html
