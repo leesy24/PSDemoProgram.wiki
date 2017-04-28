@@ -15,7 +15,7 @@ https://learn.adafruit.com/running-programs-automatically-on-your-tiny-computer/
 >  
 > [Install]
 > WantedBy=multi-user.target
-> Alias=PSDemoPrograM.service
+> Alias=PSDemoProgram.service
 
 ```
 ~$ sudo systemctl enable PSDemoProgram.service
