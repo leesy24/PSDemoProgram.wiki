@@ -11,7 +11,6 @@ https://learn.adafruit.com/running-programs-automatically-on-your-tiny-computer/
 >  
 > [Service]
 > ExecStart=/home/debian/PSDemoProgram RELAY_U /dev/ttyO1 10.0.8.86 1024 1025
-> StandardOutput=null
 >  
 > [Install]
 > WantedBy=multi-user.target
