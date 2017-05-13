@@ -8,3 +8,5 @@ Enjoy!
 * [Programmer Guide for BBB & Windows on Eclipse of Windows 64bits](Programmer-Guide-for-BBB-&-Windows-on-Eclipse-of-Windows-64bits)
 * [Programmer Guide for Windows on cmd.exe of Windows 64bits](Programmer-Guide-for-Windows-on-cmd.exe-of-Windows-64bits)
 
+## Helpful pages
+* [[BBB] Add one more static IP address on eth0](https://github.com/leesy24/BBB_Web_Manager/wiki/%5BBBB%5D-Add-one-more-static-IP-address-on-eth0)
