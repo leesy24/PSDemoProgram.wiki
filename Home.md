@@ -10,3 +10,4 @@ Enjoy!
 
 ## Helpful pages
 * [[BBB] Add one more static IP address on eth0](https://github.com/leesy24/BBB_Web_Manager/wiki/%5BBBB%5D-Add-one-more-static-IP-address-on-eth0)
+* [[BBB] Enable serial UART 1~5 ports](https://github.com/leesy24/BBB_Web_Manager/wiki/%5BBBB%5D-Enable-serial-UART-1~5-ports)
